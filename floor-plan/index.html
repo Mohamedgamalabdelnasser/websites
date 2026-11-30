@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Floor Plan — Level 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead__brand">
+        <p class="eyebrow">Architectural Drawing</p>
+        <h1>Floor Plan</h1>
+        <p class="lede">Level 1 · Central corridor layout derived from site sketch</p>
+      </div>
+      <div class="masthead__meta">
+        <div class="meta-block">
+          <span class="meta-label">Drawing</span>
+          <span class="meta-value">FP-01</span>
+        </div>
+        <div class="meta-block">
+          <span class="meta-label">Scale</span>
+          <span class="meta-value">1 : 100</span>
+        </div>
+        <div class="meta-block">
+          <span class="meta-label">Units</span>
+          <span class="meta-value">Meters</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <aside class="legend" aria-label="Room legend">
+        <h2>Spaces</h2>
+        <ul>
+          <li><span class="swatch swatch--living"></span>Living</li>
+          <li><span class="swatch swatch--bedroom"></span>Bedroom</li>
+          <li><span class="swatch swatch--kitchen"></span>Kitchen</li>
+          <li><span class="swatch swatch--bath"></span>Bath / WC</li>
+          <li><span class="swatch swatch--hall"></span>Hallway</li>
+          <li><span class="swatch swatch--stair"></span>Stair</li>
+        </ul>
+        <div class="north">
+          <svg viewBox="0 0 48 64" width="40" height="54" aria-hidden="true">
+            <polygon points="24,4 30,36 24,30 18,36" fill="currentColor" />
+            <text x="24" y="56" text-anchor="middle" font-size="14" font-family="Manrope, sans-serif" font-weight="700" fill="currentColor">N</text>
+          </svg>
+        </div>
+      </aside>
+
+      <figure class="plan-frame">
+        <svg
+          class="plan"
+          viewBox="0 0 520 760"
+          role="img"
+          aria-labelledby="planTitle planDesc"
+        >
+          <title id="planTitle">Level 1 floor plan</title>
+          <desc id="planDesc">
+            Rectangular floor with a central north–south hallway.
+            Left: two bedrooms, stairs, and a bathroom.
+            Right: living room, kitchen, dining, and a bedroom.
+          </desc>
+
+          <defs>
+            <pattern id="paperGrain" width="120" height="120" patternUnits="userSpaceOnUse">
+              <rect width="120" height="120" fill="#f3eee4" />
+              <circle cx="18" cy="22" r="0.6" fill="#d9d0c0" opacity="0.5" />
+              <circle cx="64" cy="48" r="0.5" fill="#cfc5b4" opacity="0.45" />
+              <circle cx="96" cy="14" r="0.7" fill="#d4cbb8" opacity="0.4" />
+              <circle cx="40" cy="90" r="0.5" fill="#c9bfae" opacity="0.35" />
+            </pattern>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="8" stroke="#8a9490" stroke-width="1.2" opacity="0.35" />
+            </pattern>
+            <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#2a332e" flood-opacity="0.12" />
+            </filter>
+          </defs>
+
+          <!-- Sheet background -->
+          <rect class="sheet" x="16" y="16" width="488" height="728" rx="4" fill="url(#paperGrain)" filter="url(#softShadow)" />
+
+          <!-- Outer wall shell -->
+          <g class="walls" stroke="#1f2a26" stroke-linejoin="miter" fill="none">
+            <!-- Outer perimeter (thick) -->
+            <rect x="56" y="56" width="408" height="648" stroke-width="10" />
+          </g>
+
+          <!-- Room fills -->
+          <g class="fills" opacity="0.92">
+            <!-- Left column -->
+            <rect class="fill fill--bedroom room-anim" x="61" y="61" width="168" height="196" fill="#dce8df" />
+            <rect class="fill fill--bedroom room-anim" x="61" y="257" width="168" height="176" fill="#d5e3d8" style="animation-delay:0.08s" />
+            <rect class="fill fill--stair room-anim" x="61" y="433" width="168" height="110" fill="#e8e2d4" style="animation-delay:0.16s" />
+            <rect class="fill fill--bath room-anim" x="61" y="543" width="168" height="156" fill="#d5e4ea" style="animation-delay:0.24s" />
+
+            <!-- Hall -->
+            <rect class="fill fill--hall room-anim" x="229" y="61" width="62" height="638" fill="#ebe6da" style="animation-delay:0.1s" />
+
+            <!-- Right column -->
+            <rect class="fill fill--living room-anim" x="291" y="61" width="168" height="196" fill="#e5ddd0" style="animation-delay:0.12s" />
+            <rect class="fill fill--kitchen room-anim" x="291" y="257" width="168" height="128" fill="#e8d9c8" style="animation-delay:0.18s" />
+            <rect class="fill fill--living room-anim" x="291" y="385" width="168" height="128" fill="#e2d8c6" style="animation-delay:0.22s" />
+            <rect class="fill fill--bedroom room-anim" x="291" y="513" width="168" height="186" fill="#d8e4dc" style="animation-delay:0.28s" />
+          </g>
+
+          <!-- Interior partitions -->
+          <g class="partitions" stroke="#1f2a26" stroke-width="6" stroke-linecap="square" fill="none">
+            <!-- Left vertical wall (between left rooms and hall) -->
+            <line x1="229" y1="61" x2="229" y2="433" />
+            <!-- Left wall beside stairs/bath (continues) -->
+            <line x1="229" y1="433" x2="229" y2="699" />
+
+            <!-- Right vertical wall -->
+            <line x1="291" y1="61" x2="291" y2="699" />
+
+            <!-- Left horizontal partitions -->
+            <line x1="61" y1="257" x2="229" y2="257" />
+            <line x1="61" y1="433" x2="229" y2="433" />
+            <line x1="61" y1="543" x2="229" y2="543" />
+
+            <!-- Right horizontal partitions -->
+            <line x1="291" y1="257" x2="459" y2="257" />
+            <line x1="291" y1="385" x2="459" y2="385" />
+            <line x1="291" y1="513" x2="459" y2="513" />
+          </g>
+
+          <!-- Door openings (cover wall gaps with fill color) + door swings -->
+          <g class="doors">
+            <!-- Bedroom A → hall (gap near bottom of room) -->
+            <rect x="226" y="210" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 229 210 A 36 36 0 0 1 265 246" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="229" y1="210" x2="265" y2="210" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Bedroom B → hall (gap near top of room) -->
+            <rect x="226" y="268" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 229 304 A 36 36 0 0 0 265 268" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="229" y1="304" x2="265" y2="304" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Bath → hall -->
+            <rect x="226" y="580" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 229 580 A 36 36 0 0 1 265 616" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="229" y1="580" x2="265" y2="580" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Living → hall -->
+            <rect x="282" y="210" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 291 210 A 36 36 0 0 0 255 246" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="291" y1="210" x2="255" y2="210" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Kitchen → hall -->
+            <rect x="282" y="278" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 291 314 A 36 36 0 0 1 255 278" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="291" y1="314" x2="255" y2="314" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Dining → hall -->
+            <rect x="282" y="406" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 291 442 A 36 36 0 0 1 255 406" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="291" y1="442" x2="255" y2="442" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Bedroom C → hall -->
+            <rect x="282" y="560" width="12" height="36" fill="#ebe6da" />
+            <path class="door-swing" d="M 291 596 A 36 36 0 0 1 255 560" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="291" y1="596" x2="255" y2="596" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+
+            <!-- Main entry at bottom of hall -->
+            <rect x="241" y="694" width="38" height="12" fill="#ebe6da" />
+            <path class="door-swing" d="M 241 699 A 38 38 0 0 1 279 661" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2" />
+            <line x1="241" y1="699" x2="241" y2="661" stroke="#1f2a26" stroke-width="3" class="door-leaf" />
+          </g>
+
+          <!-- Stairs -->
+          <g class="stairs" aria-hidden="true">
+            <rect x="78" y="448" width="134" height="80" fill="url(#hatch)" stroke="#1f2a26" stroke-width="1.5" />
+            <g stroke="#1f2a26" stroke-width="2">
+              <line x1="78" y1="460" x2="212" y2="460" />
+              <line x1="78" y1="472" x2="212" y2="472" />
+              <line x1="78" y1="484" x2="212" y2="484" />
+              <line x1="78" y1="496" x2="212" y2="496" />
+              <line x1="78" y1="508" x2="212" y2="508" />
+              <line x1="78" y1="520" x2="212" y2="520" />
+            </g>
+            <polygon points="200,454 212,488 188,488" fill="#1f2a26" opacity="0.7" />
+            <text x="145" y="500" text-anchor="middle" class="room-label room-label--sm">UP</text>
+          </g>
+
+          <!-- Bathroom fixtures -->
+          <g class="fixtures" fill="none" stroke="#3d5a66" stroke-width="2">
+            <!-- Toilet -->
+            <rect x="84" y="568" width="28" height="40" rx="8" />
+            <ellipse cx="98" cy="578" rx="8" ry="6" fill="#d5e4ea" />
+            <!-- Sink -->
+            <rect x="130" y="568" width="36" height="22" rx="4" />
+            <circle cx="148" cy="579" r="5" fill="#b7cdd6" stroke="none" />
+            <!-- Shower -->
+            <rect x="84" y="630" width="70" height="54" />
+            <path d="M 84 630 L 154 684 M 154 630 L 84 684" stroke="#3d5a66" stroke-width="1.2" opacity="0.55" />
+          </g>
+
+          <!-- Kitchen counter hint -->
+          <g class="fixtures" fill="#d4b896" stroke="#6b5340" stroke-width="1.5" opacity="0.85">
+            <rect x="305" y="272" width="22" height="98" />
+            <rect x="327" y="348" width="116" height="22" />
+          </g>
+
+          <!-- Room labels -->
+          <g class="labels" fill="#1f2a26" text-anchor="middle">
+            <text x="145" y="150" class="room-label">Bedroom 1</text>
+            <text x="145" y="170" class="room-sub">3.4 × 4.0 m</text>
+
+            <text x="145" y="340" class="room-label">Bedroom 2</text>
+            <text x="145" y="360" class="room-sub">3.4 × 3.6 m</text>
+
+            <text x="145" y="620" class="room-label">Bath</text>
+            <text x="145" y="638" class="room-sub">3.4 × 3.2 m</text>
+
+            <text x="260" y="380" class="room-label room-label--vert" transform="rotate(-90 260 380)">Hall</text>
+
+            <text x="375" y="150" class="room-label">Living</text>
+            <text x="375" y="170" class="room-sub">3.4 × 4.0 m</text>
+
+            <text x="375" y="318" class="room-label">Kitchen</text>
+            <text x="375" y="336" class="room-sub">3.4 × 2.6 m</text>
+
+            <text x="375" y="446" class="room-label">Dining</text>
+            <text x="375" y="464" class="room-sub">3.4 × 2.6 m</text>
+
+            <text x="375" y="600" class="room-label">Bedroom 3</text>
+            <text x="375" y="620" class="room-sub">3.4 × 3.8 m</text>
+          </g>
+
+          <!-- Dimension ticks (outer) -->
+          <g class="dims" stroke="#6b7870" fill="#6b7870" stroke-width="1">
+            <line x1="56" y1="40" x2="464" y2="40" />
+            <line x1="56" y1="36" x2="56" y2="44" />
+            <line x1="464" y1="36" x2="464" y2="44" />
+            <text x="260" y="34" text-anchor="middle" class="dim-text">8.2 m</text>
+
+            <line x1="480" y1="56" x2="480" y2="704" />
+            <line x1="476" y1="56" x2="484" y2="56" />
+            <line x1="476" y1="704" x2="484" y2="704" />
+            <text x="492" y="380" text-anchor="middle" class="dim-text" transform="rotate(90 492 380)">13.0 m</text>
+          </g>
+
+          <!-- Scale bar -->
+          <g class="scalebar" transform="translate(70, 720)">
+            <line x1="0" y1="0" x2="100" y2="0" stroke="#1f2a26" stroke-width="2" />
+            <line x1="0" y1="-4" x2="0" y2="4" stroke="#1f2a26" stroke-width="2" />
+            <line x1="50" y1="-4" x2="50" y2="4" stroke="#1f2a26" stroke-width="2" />
+            <line x1="100" y1="-4" x2="100" y2="4" stroke="#1f2a26" stroke-width="2" />
+            <text x="0" y="16" class="dim-text" text-anchor="middle">0</text>
+            <text x="50" y="16" class="dim-text" text-anchor="middle">1</text>
+            <text x="100" y="16" class="dim-text" text-anchor="middle">2 m</text>
+          </g>
+        </svg>
+        <figcaption class="plan-caption">
+          Central corridor plan · entrance at south · stairs rise from mid-west bay
+        </figcaption>
+      </figure>
+    </main>
+
+    <footer class="sheet-footer">
+      <p>Redrawn from hand sketch · for visualization only · not a construction document</p>
+    </footer>
+  </div>
+</body>
+</html>
