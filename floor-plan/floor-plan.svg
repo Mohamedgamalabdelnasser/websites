@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <defs>
+    <pattern id="paperGrain" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#f3eee4"/>
+      <circle cx="18" cy="22" r="0.6" fill="#d9d0c0" opacity="0.5"/>
+      <circle cx="64" cy="48" r="0.5" fill="#cfc5b4" opacity="0.45"/>
+      <circle cx="96" cy="14" r="0.7" fill="#d4cbb8" opacity="0.4"/>
+      <circle cx="40" cy="90" r="0.5" fill="#c9bfae" opacity="0.35"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#8a9490" stroke-width="1.2" opacity="0.35"/>
+    </pattern>
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#2a332e" flood-opacity="0.12"/>
+    </filter>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-size: 42px; fill: #2f4a3c; }
+      .eyebrow { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; fill: #b86a3d; }
+      .meta { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #5c6b64; }
+      .meta-strong { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 700; fill: #1f2a26; }
+      .room-label { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.5px; fill: #1f2a26; }
+      .room-sub { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #5c6b64; }
+      .dim-text { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 600; fill: #6b7870; }
+      .legend-text { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #1f2a26; }
+      .footer { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #5c6b64; }
+      .caption { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #5c6b64; }
+    </style>
+  </defs>
+
+  <!-- Page background -->
+  <rect width="900" height="1200" fill="#e4dfd3"/>
+  <rect x="28" y="28" width="844" height="1144" fill="#ebe6dc" stroke="#cfc6b6" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="64" y="72" class="eyebrow">ARCHITECTURAL DRAWING</text>
+  <text x="64" y="118" class="title">Floor Plan</text>
+  <text x="64" y="148" class="meta">Level 1 · Central corridor layout derived from site sketch</text>
+
+  <!-- Meta blocks -->
+  <g transform="translate(560, 58)">
+    <rect x="0" y="0" width="280" height="72" fill="#f3eee4" stroke="#cfc6b6" stroke-width="1"/>
+    <text x="24" y="28" class="meta">DRAWING</text>
+    <text x="24" y="50" class="meta-strong">FP-01</text>
+    <text x="110" y="28" class="meta">SCALE</text>
+    <text x="110" y="50" class="meta-strong">1 : 100</text>
+    <text x="200" y="28" class="meta">UNITS</text>
+    <text x="200" y="50" class="meta-strong">Meters</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(64, 190)">
+    <text x="0" y="0" class="eyebrow">SPACES</text>
+    <rect x="0" y="16" width="14" height="14" fill="#e5ddd0" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="22" y="28" class="legend-text">Living</text>
+    <rect x="90" y="16" width="14" height="14" fill="#dce8df" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="112" y="28" class="legend-text">Bedroom</text>
+    <rect x="196" y="16" width="14" height="14" fill="#e8d9c8" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="218" y="28" class="legend-text">Kitchen</text>
+    <rect x="290" y="16" width="14" height="14" fill="#d5e4ea" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="312" y="28" class="legend-text">Bath</text>
+    <rect x="368" y="16" width="14" height="14" fill="#ebe6da" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="390" y="28" class="legend-text">Hall</text>
+    <rect x="448" y="16" width="14" height="14" fill="#e8e2d4" stroke="#1f2a26" stroke-width="0.8"/>
+    <text x="470" y="28" class="legend-text">Stair</text>
+  </g>
+
+  <!-- North arrow -->
+  <g transform="translate(820, 178)" fill="#2f4a3c">
+    <polygon points="0,-22 6,8 0,2 -6,8"/>
+    <text x="0" y="28" text-anchor="middle" class="meta-strong">N</text>
+  </g>
+
+  <!-- Plan sheet -->
+  <g transform="translate(190, 240)">
+    <rect x="0" y="0" width="520" height="760" rx="4" fill="url(#paperGrain)" filter="url(#softShadow)" stroke="#cfc6b6" stroke-width="1"/>
+
+    <!-- Room fills -->
+    <rect x="61" y="61" width="168" height="196" fill="#dce8df"/>
+    <rect x="61" y="257" width="168" height="176" fill="#d5e3d8"/>
+    <rect x="61" y="433" width="168" height="110" fill="#e8e2d4"/>
+    <rect x="61" y="543" width="168" height="156" fill="#d5e4ea"/>
+    <rect x="229" y="61" width="62" height="638" fill="#ebe6da"/>
+    <rect x="291" y="61" width="168" height="196" fill="#e5ddd0"/>
+    <rect x="291" y="257" width="168" height="128" fill="#e8d9c8"/>
+    <rect x="291" y="385" width="168" height="128" fill="#e2d8c6"/>
+    <rect x="291" y="513" width="168" height="186" fill="#d8e4dc"/>
+
+    <!-- Outer wall -->
+    <rect x="56" y="56" width="408" height="648" fill="none" stroke="#1f2a26" stroke-width="10"/>
+
+    <!-- Partitions -->
+    <g stroke="#1f2a26" stroke-width="6" stroke-linecap="square" fill="none">
+      <line x1="229" y1="61" x2="229" y2="699"/>
+      <line x1="291" y1="61" x2="291" y2="699"/>
+      <line x1="61" y1="257" x2="229" y2="257"/>
+      <line x1="61" y1="433" x2="229" y2="433"/>
+      <line x1="61" y1="543" x2="229" y2="543"/>
+      <line x1="291" y1="257" x2="459" y2="257"/>
+      <line x1="291" y1="385" x2="459" y2="385"/>
+      <line x1="291" y1="513" x2="459" y2="513"/>
+    </g>
+
+    <!-- Door openings + swings -->
+    <g>
+      <rect x="226" y="210" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 229 210 A 36 36 0 0 1 265 246" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="229" y1="210" x2="265" y2="210" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="226" y="268" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 229 304 A 36 36 0 0 0 265 268" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="229" y1="304" x2="265" y2="304" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="226" y="580" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 229 580 A 36 36 0 0 1 265 616" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="229" y1="580" x2="265" y2="580" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="282" y="210" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 291 210 A 36 36 0 0 0 255 246" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="291" y1="210" x2="255" y2="210" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="282" y="278" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 291 314 A 36 36 0 0 1 255 278" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="291" y1="314" x2="255" y2="314" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="282" y="406" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 291 442 A 36 36 0 0 1 255 406" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="291" y1="442" x2="255" y2="442" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="282" y="560" width="12" height="36" fill="#ebe6da"/>
+      <path d="M 291 596 A 36 36 0 0 1 255 560" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="291" y1="596" x2="255" y2="596" stroke="#1f2a26" stroke-width="3"/>
+
+      <rect x="241" y="694" width="38" height="12" fill="#ebe6da"/>
+      <path d="M 241 699 A 38 38 0 0 1 279 661" fill="none" stroke="#5a6b63" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <line x1="241" y1="699" x2="241" y2="661" stroke="#1f2a26" stroke-width="3"/>
+    </g>
+
+    <!-- Stairs -->
+    <g>
+      <rect x="78" y="448" width="134" height="80" fill="url(#hatch)" stroke="#1f2a26" stroke-width="1.5"/>
+      <g stroke="#1f2a26" stroke-width="2">
+        <line x1="78" y1="460" x2="212" y2="460"/>
+        <line x1="78" y1="472" x2="212" y2="472"/>
+        <line x1="78" y1="484" x2="212" y2="484"/>
+        <line x1="78" y1="496" x2="212" y2="496"/>
+        <line x1="78" y1="508" x2="212" y2="508"/>
+        <line x1="78" y1="520" x2="212" y2="520"/>
+      </g>
+      <polygon points="200,454 212,488 188,488" fill="#1f2a26" opacity="0.7"/>
+      <text x="145" y="500" text-anchor="middle" class="room-label" style="font-size:12px;letter-spacing:2px;">UP</text>
+    </g>
+
+    <!-- Bath fixtures -->
+    <g fill="none" stroke="#3d5a66" stroke-width="2">
+      <rect x="84" y="568" width="28" height="40" rx="8"/>
+      <ellipse cx="98" cy="578" rx="8" ry="6" fill="#d5e4ea"/>
+      <rect x="130" y="568" width="36" height="22" rx="4"/>
+      <circle cx="148" cy="579" r="5" fill="#b7cdd6" stroke="none"/>
+      <rect x="84" y="630" width="70" height="54"/>
+      <path d="M 84 630 L 154 684 M 154 630 L 84 684" stroke="#3d5a66" stroke-width="1.2" opacity="0.55"/>
+    </g>
+
+    <!-- Kitchen counters -->
+    <g fill="#d4b896" stroke="#6b5340" stroke-width="1.5" opacity="0.85">
+      <rect x="305" y="272" width="22" height="98"/>
+      <rect x="327" y="348" width="116" height="22"/>
+    </g>
+
+    <!-- Labels -->
+    <g text-anchor="middle">
+      <text x="145" y="150" class="room-label">Bedroom 1</text>
+      <text x="145" y="170" class="room-sub">3.4 × 4.0 m</text>
+      <text x="145" y="340" class="room-label">Bedroom 2</text>
+      <text x="145" y="360" class="room-sub">3.4 × 3.6 m</text>
+      <text x="145" y="620" class="room-label">Bath</text>
+      <text x="145" y="638" class="room-sub">3.4 × 3.2 m</text>
+      <text x="260" y="380" class="room-label" transform="rotate(-90 260 380)">Hall</text>
+      <text x="375" y="150" class="room-label">Living</text>
+      <text x="375" y="170" class="room-sub">3.4 × 4.0 m</text>
+      <text x="375" y="318" class="room-label">Kitchen</text>
+      <text x="375" y="336" class="room-sub">3.4 × 2.6 m</text>
+      <text x="375" y="446" class="room-label">Dining</text>
+      <text x="375" y="464" class="room-sub">3.4 × 2.6 m</text>
+      <text x="375" y="600" class="room-label">Bedroom 3</text>
+      <text x="375" y="620" class="room-sub">3.4 × 3.8 m</text>
+    </g>
+
+    <!-- Dimensions -->
+    <g stroke="#6b7870" fill="#6b7870" stroke-width="1">
+      <line x1="56" y1="40" x2="464" y2="40"/>
+      <line x1="56" y1="36" x2="56" y2="44"/>
+      <line x1="464" y1="36" x2="464" y2="44"/>
+      <text x="260" y="34" text-anchor="middle" class="dim-text">8.2 m</text>
+      <line x1="480" y1="56" x2="480" y2="704"/>
+      <line x1="476" y1="56" x2="484" y2="56"/>
+      <line x1="476" y1="704" x2="484" y2="704"/>
+      <text x="492" y="380" text-anchor="middle" class="dim-text" transform="rotate(90 492 380)">13.0 m</text>
+    </g>
+
+    <!-- Scale bar -->
+    <g transform="translate(70, 720)">
+      <line x1="0" y1="0" x2="100" y2="0" stroke="#1f2a26" stroke-width="2"/>
+      <line x1="0" y1="-4" x2="0" y2="4" stroke="#1f2a26" stroke-width="2"/>
+      <line x1="50" y1="-4" x2="50" y2="4" stroke="#1f2a26" stroke-width="2"/>
+      <line x1="100" y1="-4" x2="100" y2="4" stroke="#1f2a26" stroke-width="2"/>
+      <text x="0" y="16" class="dim-text" text-anchor="middle">0</text>
+      <text x="50" y="16" class="dim-text" text-anchor="middle">1</text>
+      <text x="100" y="16" class="dim-text" text-anchor="middle">2 m</text>
+    </g>
+  </g>
+
+  <text x="450" y="1030" text-anchor="middle" class="caption">Central corridor plan · entrance at south · stairs rise from mid-west bay</text>
+  <text x="450" y="1135" text-anchor="middle" class="footer">Redrawn from hand sketch · for visualization only · not a construction document</text>
+</svg>
